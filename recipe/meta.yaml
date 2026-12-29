@@ -12,7 +12,7 @@ source:
 
 build:
   noarch: python
-  number: 0
+  number: 1
   script: {{ PYTHON }} -m pip install --no-deps --ignore-installed .
   entry_points:
     - diffpy.cmi = diffpy.cmi.cli:main
@@ -31,7 +31,6 @@ requirements:
     - scipy
     - packaging
     - pyyaml
-    - requests # remove when print info test is fixed
     - matplotlib-base
     - diffpy.structure
     - diffpy.utils
